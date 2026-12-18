@@ -1,0 +1,11 @@
+# dépendances minimales des tests (sans LLM, sans RCAEval)
+numpy>=2.3
+pandas>=2.3
+scipy>=1.16
+scikit-learn>=1.7
+lightgbm>=4.5
+pyarrow>=20
+joblib>=1.4
+langgraph>=1.0
+langchain-core>=1.0
+pytest>=8

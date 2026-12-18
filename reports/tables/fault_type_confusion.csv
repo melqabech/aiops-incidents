@@ -1,0 +1,8 @@
+vraie_panne,cpu,mem,disk,delay,loss,socket,code
+cpu,67,2,36,2,3,10,0
+mem,3,84,19,4,2,5,3
+disk,40,8,65,0,1,2,4
+delay,1,2,2,75,36,4,0
+loss,2,4,3,50,54,1,6
+socket,9,0,0,0,1,35,0
+code,2,4,13,9,6,3,53

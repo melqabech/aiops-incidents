@@ -1,0 +1,600 @@
+{
+  "data": {
+    "n_cases": 735,
+    "by_suite": {
+      "RE1": 375,
+      "RE2": 270,
+      "RE3": 90
+    },
+    "faults": [
+      "cpu",
+      "delay",
+      "disk",
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "loss",
+      "mem",
+      "socket"
+    ],
+    "n_metrics_range": [
+      49,
+      376
+    ]
+  },
+  "rca": {
+    "protocol": "fenêtre de 10 min avant/après l'injection (main.py RCAEval) ; classement appris évalué système par système (entraîné sur les 2 autres)",
+    "by_suite": {
+      "RE1": {
+        "dummy": {
+          "AC@1": 0.088,
+          "AC@3": 0.237,
+          "Avg@5": 0.228,
+          "coverage": 1.0
+        },
+        "nsigma": {
+          "AC@1": 0.635,
+          "AC@3": 0.869,
+          "Avg@5": 0.828,
+          "coverage": 1.0
+        },
+        "e_diagnosis": {
+          "AC@1": 0.059,
+          "AC@3": 0.261,
+          "Avg@5": 0.203,
+          "coverage": 1.0
+        },
+        "granger_pagerank": {
+          "AC@1": 0.148,
+          "AC@3": 0.432,
+          "Avg@5": 0.41,
+          "coverage": 0.667
+        },
+        "pc_pagerank": {
+          "AC@1": 0.14,
+          "AC@3": 0.36,
+          "Avg@5": 0.354,
+          "coverage": 0.667
+        },
+        "circa": {
+          "AC@1": 0.656,
+          "AC@3": 0.92,
+          "Avg@5": 0.873,
+          "coverage": 0.667
+        },
+        "baro": {
+          "AC@1": 0.715,
+          "AC@3": 0.909,
+          "Avg@5": 0.878,
+          "coverage": 1.0
+        },
+        "zmed_rule": {
+          "AC@1": 0.781,
+          "AC@3": 0.941,
+          "Avg@5": 0.915,
+          "coverage": 1.0
+        },
+        "ranker": {
+          "AC@1": 0.84,
+          "AC@3": 0.931,
+          "Avg@5": 0.916,
+          "coverage": 1.0
+        }
+      },
+      "RE2": {
+        "dummy": {
+          "AC@1": 0.085,
+          "AC@3": 0.256,
+          "Avg@5": 0.244,
+          "coverage": 1.0
+        },
+        "nsigma": {
+          "AC@1": 0.8,
+          "AC@3": 0.911,
+          "Avg@5": 0.896,
+          "coverage": 1.0
+        },
+        "e_diagnosis": {
+          "AC@1": 0.063,
+          "AC@3": 0.219,
+          "Avg@5": 0.175,
+          "coverage": 1.0
+        },
+        "granger_pagerank": {
+          "AC@1": 0.133,
+          "AC@3": 0.428,
+          "Avg@5": 0.427,
+          "coverage": 0.667
+        },
+        "pc_pagerank": {
+          "AC@1": 0.156,
+          "AC@3": 0.372,
+          "Avg@5": 0.378,
+          "coverage": 0.667
+        },
+        "circa": {
+          "AC@1": 0.694,
+          "AC@3": 0.911,
+          "Avg@5": 0.871,
+          "coverage": 0.667
+        },
+        "baro": {
+          "AC@1": 0.293,
+          "AC@3": 0.885,
+          "Avg@5": 0.769,
+          "coverage": 1.0
+        },
+        "zmed_rule": {
+          "AC@1": 0.73,
+          "AC@3": 0.944,
+          "Avg@5": 0.9,
+          "coverage": 1.0
+        },
+        "ranker": {
+          "AC@1": 0.859,
+          "AC@3": 0.944,
+          "Avg@5": 0.928,
+          "coverage": 1.0
+        }
+      },
+      "RE3": {
+        "dummy": {
+          "AC@1": 0.067,
+          "AC@3": 0.167,
+          "Avg@5": 0.182,
+          "coverage": 1.0
+        },
+        "nsigma": {
+          "AC@1": 0.733,
+          "AC@3": 0.944,
+          "Avg@5": 0.896,
+          "coverage": 1.0
+        },
+        "e_diagnosis": {
+          "AC@1": 0.022,
+          "AC@3": 0.211,
+          "Avg@5": 0.158,
+          "coverage": 1.0
+        },
+        "granger_pagerank": {
+          "AC@1": 0.233,
+          "AC@3": 0.517,
+          "Avg@5": 0.477,
+          "coverage": 0.667
+        },
+        "pc_pagerank": {
+          "AC@1": 0.1,
+          "AC@3": 0.417,
+          "Avg@5": 0.413,
+          "coverage": 0.667
+        },
+        "circa": {
+          "AC@1": 0.75,
+          "AC@3": 0.983,
+          "Avg@5": 0.927,
+          "coverage": 0.667
+        },
+        "baro": {
+          "AC@1": 0.256,
+          "AC@3": 0.978,
+          "Avg@5": 0.82,
+          "coverage": 1.0
+        },
+        "zmed_rule": {
+          "AC@1": 0.567,
+          "AC@3": 0.756,
+          "Avg@5": 0.713,
+          "coverage": 1.0
+        },
+        "ranker": {
+          "AC@1": 0.967,
+          "AC@3": 1.0,
+          "Avg@5": 0.993,
+          "coverage": 1.0
+        }
+      }
+    },
+    "paired_tests": [
+      {
+        "reference": "baro",
+        "suite": "RE1",
+        "n": 375,
+        "delta_AC@1": 0.1253,
+        "b_only_correct": 55,
+        "a_only_correct": 8,
+        "p_mcnemar": 0.0,
+        "delta_Avg@5": 0.0379,
+        "delta_Avg@5_ci_low": 0.0203,
+        "delta_Avg@5_ci_high": 0.0565
+      },
+      {
+        "reference": "baro",
+        "suite": "RE2",
+        "n": 270,
+        "delta_AC@1": 0.5667,
+        "b_only_correct": 166,
+        "a_only_correct": 13,
+        "p_mcnemar": 0.0,
+        "delta_Avg@5": 0.1593,
+        "delta_Avg@5_ci_low": 0.1304,
+        "delta_Avg@5_ci_high": 0.1896
+      },
+      {
+        "reference": "baro",
+        "suite": "RE3",
+        "n": 90,
+        "delta_AC@1": 0.7111,
+        "b_only_correct": 64,
+        "a_only_correct": 0,
+        "p_mcnemar": 0.0,
+        "delta_Avg@5": 0.1733,
+        "delta_Avg@5_ci_low": 0.1422,
+        "delta_Avg@5_ci_high": 0.2067
+      },
+      {
+        "reference": "nsigma",
+        "suite": "RE1",
+        "n": 375,
+        "delta_AC@1": 0.2053,
+        "b_only_correct": 91,
+        "a_only_correct": 14,
+        "p_mcnemar": 0.0,
+        "delta_Avg@5": 0.088,
+        "delta_Avg@5_ci_low": 0.0624,
+        "delta_Avg@5_ci_high": 0.1131
+      },
+      {
+        "reference": "nsigma",
+        "suite": "RE2",
+        "n": 270,
+        "delta_AC@1": 0.0593,
+        "b_only_correct": 30,
+        "a_only_correct": 14,
+        "p_mcnemar": 0.0226,
+        "delta_Avg@5": 0.0326,
+        "delta_Avg@5_ci_low": 0.0081,
+        "delta_Avg@5_ci_high": 0.0607
+      },
+      {
+        "reference": "nsigma",
+        "suite": "RE3",
+        "n": 90,
+        "delta_AC@1": 0.2333,
+        "b_only_correct": 21,
+        "a_only_correct": 0,
+        "p_mcnemar": 0.0,
+        "delta_Avg@5": 0.0978,
+        "delta_Avg@5_ci_low": 0.0556,
+        "delta_Avg@5_ci_high": 0.1467
+      },
+      {
+        "reference": "circa",
+        "suite": "RE1",
+        "n": 250,
+        "delta_AC@1": 0.256,
+        "b_only_correct": 70,
+        "a_only_correct": 6,
+        "p_mcnemar": 0.0,
+        "delta_Avg@5": 0.0912,
+        "delta_Avg@5_ci_low": 0.0672,
+        "delta_Avg@5_ci_high": 0.1168
+      },
+      {
+        "reference": "circa",
+        "suite": "RE2",
+        "n": 180,
+        "delta_AC@1": 0.2222,
+        "b_only_correct": 48,
+        "a_only_correct": 8,
+        "p_mcnemar": 0.0,
+        "delta_Avg@5": 0.1011,
+        "delta_Avg@5_ci_low": 0.0656,
+        "delta_Avg@5_ci_high": 0.1411
+      },
+      {
+        "reference": "circa",
+        "suite": "RE3",
+        "n": 60,
+        "delta_AC@1": 0.2333,
+        "b_only_correct": 14,
+        "a_only_correct": 0,
+        "p_mcnemar": 0.0001,
+        "delta_Avg@5": 0.07,
+        "delta_Avg@5_ci_low": 0.04,
+        "delta_Avg@5_ci_high": 0.1067
+      },
+      {
+        "reference": "zmed_rule",
+        "suite": "RE1",
+        "n": 375,
+        "delta_AC@1": 0.0587,
+        "b_only_correct": 33,
+        "a_only_correct": 11,
+        "p_mcnemar": 0.0013,
+        "delta_Avg@5": 0.0016,
+        "delta_Avg@5_ci_low": -0.0133,
+        "delta_Avg@5_ci_high": 0.016
+      },
+      {
+        "reference": "zmed_rule",
+        "suite": "RE2",
+        "n": 270,
+        "delta_AC@1": 0.1296,
+        "b_only_correct": 40,
+        "a_only_correct": 5,
+        "p_mcnemar": 0.0,
+        "delta_Avg@5": 0.0281,
+        "delta_Avg@5_ci_low": 0.0096,
+        "delta_Avg@5_ci_high": 0.0467
+      },
+      {
+        "reference": "zmed_rule",
+        "suite": "RE3",
+        "n": 90,
+        "delta_AC@1": 0.4,
+        "b_only_correct": 36,
+        "a_only_correct": 0,
+        "p_mcnemar": 0.0,
+        "delta_Avg@5": 0.28,
+        "delta_Avg@5_ci_low": 0.2,
+        "delta_Avg@5_ci_high": 0.3622
+      }
+    ],
+    "seed_stability": {
+      "RE1": {
+        "AC@1_mean": 0.842,
+        "AC@1_sd": 0.008,
+        "Avg@5_mean": 0.917,
+        "Avg@5_sd": 0.001
+      },
+      "RE2": {
+        "AC@1_mean": 0.848,
+        "AC@1_sd": 0.008,
+        "Avg@5_mean": 0.922,
+        "Avg@5_sd": 0.004
+      },
+      "RE3": {
+        "AC@1_mean": 0.976,
+        "AC@1_sd": 0.009,
+        "Avg@5_mean": 0.993,
+        "Avg@5_sd": 0.004
+      }
+    },
+    "transfer_re1_only": [
+      {
+        "suite": "RE2",
+        "n": 270.0,
+        "AC@1": 0.807,
+        "Avg@5": 0.909
+      },
+      {
+        "suite": "RE3",
+        "n": 90.0,
+        "AC@1": 0.778,
+        "Avg@5": 0.909
+      }
+    ],
+    "top_features": {
+      "rel_z_med": 0.158,
+      "z_max": 0.141,
+      "rank_z_med": 0.13,
+      "z_q90": 0.108,
+      "rel_frac_anom": 0.095,
+      "latency_z_max": 0.039,
+      "cpu_z_q90": 0.03,
+      "latency_onset": 0.029
+    }
+  },
+  "detection": {
+    "method": "score = moyenne des 3 indicateurs les plus déviants (z robuste glissant 120 s, lissé 10 s) ; seuil = quantile des maxima des périodes normales d'autres pannes du même système",
+    "by_system_target10": {
+      "ob": {
+        "fausses_alertes": 0.102,
+        "detection_5min": 0.592,
+        "delai_median_s": 23.0
+      },
+      "ss": {
+        "fausses_alertes": 0.11,
+        "detection_5min": 0.735,
+        "delai_median_s": 25.0
+      },
+      "tt": {
+        "fausses_alertes": 0.106,
+        "detection_5min": 0.261,
+        "delai_median_s": 38.5
+      }
+    },
+    "overall_target10": {
+      "false_alarm": 0.106,
+      "detected": 0.529,
+      "delay_s": 27.0
+    }
+  },
+  "fault_type": {
+    "accuracy_7": 0.589,
+    "macro_f1_7": 0.601,
+    "accuracy_5_families": 0.81,
+    "end_to_end_service_and_type": 0.516,
+    "main_confusions": "CPU <-> disque (RE1 n'a pas d'indicateur disque) ; délai <-> perte (les deux augmentent la latence)"
+  },
+  "delay_sensitivity": [
+    {
+      "delta_s": -60,
+      "method": "ranker",
+      "AC@1": 0.771,
+      "Avg@5": 0.882
+    },
+    {
+      "delta_s": -60,
+      "method": "zmax_baro_like",
+      "AC@1": 0.529,
+      "Avg@5": 0.784
+    },
+    {
+      "delta_s": -60,
+      "method": "zmed_rule",
+      "AC@1": 0.728,
+      "Avg@5": 0.878
+    },
+    {
+      "delta_s": -30,
+      "method": "ranker",
+      "AC@1": 0.826,
+      "Avg@5": 0.907
+    },
+    {
+      "delta_s": -30,
+      "method": "zmax_baro_like",
+      "AC@1": 0.544,
+      "Avg@5": 0.796
+    },
+    {
+      "delta_s": -30,
+      "method": "zmed_rule",
+      "AC@1": 0.74,
+      "Avg@5": 0.886
+    },
+    {
+      "delta_s": 0,
+      "method": "ranker",
+      "AC@1": 0.863,
+      "Avg@5": 0.93
+    },
+    {
+      "delta_s": 0,
+      "method": "zmax_baro_like",
+      "AC@1": 0.548,
+      "Avg@5": 0.799
+    },
+    {
+      "delta_s": 0,
+      "method": "zmed_rule",
+      "AC@1": 0.736,
+      "Avg@5": 0.885
+    },
+    {
+      "delta_s": 30,
+      "method": "ranker",
+      "AC@1": 0.857,
+      "Avg@5": 0.935
+    },
+    {
+      "delta_s": 30,
+      "method": "zmax_baro_like",
+      "AC@1": 0.548,
+      "Avg@5": 0.8
+    },
+    {
+      "delta_s": 30,
+      "method": "zmed_rule",
+      "AC@1": 0.729,
+      "Avg@5": 0.88
+    },
+    {
+      "delta_s": 60,
+      "method": "ranker",
+      "AC@1": 0.848,
+      "Avg@5": 0.927
+    },
+    {
+      "delta_s": 60,
+      "method": "zmax_baro_like",
+      "AC@1": 0.566,
+      "Avg@5": 0.816
+    },
+    {
+      "delta_s": 60,
+      "method": "zmed_rule",
+      "AC@1": 0.721,
+      "Avg@5": 0.874
+    },
+    {
+      "delta_s": 120,
+      "method": "ranker",
+      "AC@1": 0.795,
+      "Avg@5": 0.901
+    },
+    {
+      "delta_s": 120,
+      "method": "zmax_baro_like",
+      "AC@1": 0.554,
+      "Avg@5": 0.8
+    },
+    {
+      "delta_s": 120,
+      "method": "zmed_rule",
+      "AC@1": 0.688,
+      "Avg@5": 0.853
+    }
+  ],
+  "agent": {
+    "llm": "qwen2.5-3b-instruct-q4_k_m",
+    "summary": [
+      {
+        "suite": "RE2",
+        "n": 46.0,
+        "service_stat": 0.87,
+        "service_agent": 0.804,
+        "type_stat": 0.587,
+        "type_agent": 0.478,
+        "famille_stat": 0.761,
+        "famille_agent": 0.63,
+        "service_et_type_stat": 0.5,
+        "service_et_type_agent": 0.348,
+        "agent_change_le_service": 0.174,
+        "dont_correction_juste": 0.125,
+        "json_valide": 1.0,
+        "garde_fou_declenche": 0.0,
+        "chiffres_fideles": 0.957,
+        "secondes_llm_median": 61.977
+      },
+      {
+        "suite": "RE3",
+        "n": 14.0,
+        "service_stat": 0.929,
+        "service_agent": 0.929,
+        "type_stat": 0.571,
+        "type_agent": 0.571,
+        "famille_stat": 0.571,
+        "famille_agent": 0.571,
+        "service_et_type_stat": 0.5,
+        "service_et_type_agent": 0.5,
+        "agent_change_le_service": 0.143,
+        "dont_correction_juste": 0.5,
+        "json_valide": 1.0,
+        "garde_fou_declenche": 0.0,
+        "chiffres_fideles": 0.979,
+        "secondes_llm_median": 69.048
+      },
+      {
+        "suite": "Total",
+        "n": 60.0,
+        "service_stat": 0.883,
+        "service_agent": 0.833,
+        "type_stat": 0.583,
+        "type_agent": 0.5,
+        "famille_stat": 0.717,
+        "famille_agent": 0.617,
+        "service_et_type_stat": 0.5,
+        "service_et_type_agent": 0.383,
+        "agent_change_le_service": 0.167,
+        "dont_correction_juste": 0.2,
+        "json_valide": 1.0,
+        "garde_fou_declenche": 0.0,
+        "chiffres_fideles": 0.964,
+        "secondes_llm_median": 62.752
+      }
+    ],
+    "expliquer": {
+      "n": 20,
+      "json_valide": 1.0,
+      "chiffres_fideles": 0.9333333333333333,
+      "llm_en_desaccord": 0.0,
+      "service_final_juste": 0.95,
+      "secondes_llm_median": 66.73480379581451,
+      "secondes_total_median": 70.34768450260162
+    }
+  }
+}

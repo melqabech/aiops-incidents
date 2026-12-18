@@ -1,0 +1,4 @@
+suite,n,service_stat,service_agent,type_stat,type_agent,famille_stat,famille_agent,service_et_type_stat,service_et_type_agent,agent_change_le_service,dont_correction_juste,json_valide,garde_fou_declenche,chiffres_fideles,secondes_llm_median
+RE2,46.0,0.87,0.804,0.587,0.478,0.761,0.63,0.5,0.348,0.174,0.125,1.0,0.0,0.957,61.977
+RE3,14.0,0.929,0.929,0.571,0.571,0.571,0.571,0.5,0.5,0.143,0.5,1.0,0.0,0.979,69.048
+Total,60.0,0.883,0.833,0.583,0.5,0.717,0.617,0.5,0.383,0.167,0.2,1.0,0.0,0.964,62.752

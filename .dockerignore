@@ -1,0 +1,7 @@
+data/
+models/llm/
+models/embeddings/
+.git
+__pycache__
+*.pyc
+notebooks/.ipynb_checkpoints

@@ -1,0 +1,28 @@
+methode,method,suite,n,couverture,AC@1,AC@3,Avg@5,Avg@5_ic_bas,Avg@5_ic_haut,AC@1_indicateur,secondes_par_cas
+BARO (FSE 2024),baro,RE1,375,1.0,0.715,0.909,0.878,0.853,0.903,0.453,0.12
+BARO (FSE 2024),baro,RE2,270,1.0,0.293,0.885,0.769,0.739,0.799,0.185,0.144
+BARO (FSE 2024),baro,RE3,90,1.0,0.256,0.978,0.82,0.787,0.851,,0.221
+CIRCA (KDD 2022),circa,RE1,250,0.667,0.656,0.92,0.873,0.843,0.898,0.452,2.87
+CIRCA (KDD 2022),circa,RE2,180,0.667,0.694,0.911,0.871,0.832,0.906,0.439,9.06
+CIRCA (KDD 2022),circa,RE3,60,0.667,0.75,0.983,0.927,0.89,0.96,,9.452
+Hasard,dummy,RE1,375,1.0,0.088,0.237,0.228,0.191,0.264,0.011,0.0
+Hasard,dummy,RE2,270,1.0,0.085,0.256,0.244,0.202,0.287,0.015,0.0
+Hasard,dummy,RE3,90,1.0,0.067,0.167,0.182,0.122,0.249,,0.0
+ε-Diagnosis,e_diagnosis,RE1,375,1.0,0.059,0.261,0.203,0.167,0.238,0.003,8.342
+ε-Diagnosis,e_diagnosis,RE2,270,1.0,0.063,0.219,0.175,0.138,0.216,0.0,5.987
+ε-Diagnosis,e_diagnosis,RE3,90,1.0,0.022,0.211,0.158,0.096,0.224,,5.328
+Granger + PageRank,granger_pagerank,RE1,250,0.667,0.148,0.432,0.41,0.366,0.458,0.024,10.737
+Granger + PageRank,granger_pagerank,RE2,180,0.667,0.133,0.428,0.427,0.376,0.479,0.011,15.0
+Granger + PageRank,granger_pagerank,RE3,60,0.667,0.233,0.517,0.477,0.38,0.573,,15.143
+N-sigma,nsigma,RE1,375,1.0,0.635,0.869,0.828,0.801,0.857,0.435,0.133
+N-sigma,nsigma,RE2,270,1.0,0.8,0.911,0.896,0.864,0.925,0.415,0.182
+N-sigma,nsigma,RE3,90,1.0,0.733,0.944,0.896,0.847,0.938,,0.162
+PC + PageRank,pc_pagerank,RE1,250,0.667,0.14,0.36,0.354,0.307,0.404,0.064,5.252
+PC + PageRank,pc_pagerank,RE2,180,0.667,0.156,0.372,0.378,0.326,0.433,0.044,13.366
+PC + PageRank,pc_pagerank,RE3,60,0.667,0.1,0.417,0.413,0.327,0.503,,8.742
+Classement appris (LambdaRank),ranker,RE1,375,1.0,0.84,0.931,0.916,0.893,0.939,0.491,
+Classement appris (LambdaRank),ranker,RE2,270,1.0,0.859,0.944,0.928,0.903,0.953,0.5,
+Classement appris (LambdaRank),ranker,RE3,90,1.0,0.967,1.0,0.993,0.984,1.0,,
+Règle : déviation médiane,zmed_rule,RE1,375,1.0,0.781,0.941,0.915,0.895,0.936,0.469,
+Règle : déviation médiane,zmed_rule,RE2,270,1.0,0.73,0.944,0.9,0.873,0.924,0.444,
+Règle : déviation médiane,zmed_rule,RE3,90,1.0,0.567,0.756,0.713,0.631,0.796,,

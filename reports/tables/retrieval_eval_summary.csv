@@ -1,0 +1,13 @@
+query,suite,runbook_hit1,runbook_hit2,runbook_family_hit1,incident_type_hit3,incident_family_hit3
+brute,RE1,0.251,0.451,0.464,0.179,0.557
+brute,RE2,0.274,0.411,0.422,0.256,0.478
+brute,RE3,0.122,0.156,0.122,0.478,0.478
+francais,RE1,0.275,0.483,0.539,0.173,0.533
+francais,RE2,0.237,0.411,0.444,0.196,0.456
+francais,RE3,0.022,0.033,0.022,0.5,0.5
+hybride,RE1,0.341,0.597,0.68,0.379,0.784
+hybride,RE2,0.4,0.53,0.589,0.419,0.615
+hybride,RE3,0.011,0.033,0.011,0.522,0.522
+brute,Total,0.244,0.4,0.407,0.244,0.518
+francais,Total,0.23,0.401,0.441,0.222,0.501
+hybride,Total,0.322,0.503,0.565,0.411,0.69
